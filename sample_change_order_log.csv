@@ -1,0 +1,4 @@
+co_number,description,status,labor_usd,material_usd,sub_usd,ohp_pct,bond_pct
+CO-001,Add 200A sub-panel in mechanical room,Approved,1850.00,1240.00,0.00,15,2
+CO-002,Relocate roof curb for RTU-2,Approved,960.00,480.00,2200.00,10,2
+CO-003,Owner upgrade to architectural LED fixtures,Pending,640.00,1920.00,0.00,15,2
